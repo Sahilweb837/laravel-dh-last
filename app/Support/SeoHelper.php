@@ -11,9 +11,14 @@ class SeoHelper
 {
     public static function resortSchema(): array
     {
-        $reviewStats = GoogleReview::active()
-            ->selectRaw('COUNT(*) as total, COALESCE(AVG(rating), 5) as avg_rating')
-            ->first();
+        $reviewStats = null;
+        try {
+            $reviewStats = GoogleReview::active()
+                ->selectRaw('COUNT(*) as total, COALESCE(AVG(rating), 5) as avg_rating')
+                ->first();
+        } catch (\Throwable $e) {
+            $reviewStats = null;
+        }
 
         $schema = [
             '@context' => 'https://schema.org',
