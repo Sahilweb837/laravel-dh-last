@@ -223,7 +223,9 @@
     <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
     @stack('vendor-scripts')
     <script src="{{ asset('script.js') }}"></script>
-    @vite(['resources/js/app.js'])
+    @if(file_exists(public_path('build/manifest.json')))
+        @vite(['resources/js/app.js'])
+    @endif
     @stack('scripts')
 </body>
 </html>
