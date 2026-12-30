@@ -1,0 +1,12 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Block direct access to sensitive files
+    <FilesMatch "^(\.env|composer\.(json|lock)|package(-lock)?\.json|artisan)$">
+        Require all denied
+    </FilesMatch>
+
+    # Forward all requests to the public/ directory (when webroot is public_html)
+    RewriteCond %{REQUEST_URI} !^/public/
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
