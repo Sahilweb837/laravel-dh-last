@@ -1,0 +1,2573 @@
+/* ==========================================================================
+   Dhauladhar Heights Resort — Unified Site-Wide Boutique Design System
+   Matches Homepage (#F2F0EC ivory frame, #0B162C / #1D285C navy, #5DC5E3 cyan)
+   Applies cleanly across About, Rooms, Weddings, Events, Gallery, Blog, Contact
+   ========================================================================== */
+
+html,
+body {
+    background: #f2f0ec !important;
+    color: #0b162c;
+    font-family: "Montserrat", -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+main {
+    background: #f2f0ec;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+/* ---------- Rounded Boutique Hero Frame on Inner Pages ---------- */
+.common-hero {
+    margin: 18px 20px 0 !important;
+    border-radius: 26px !important;
+    overflow: hidden !important;
+    min-height: 400px !important;
+    padding: 130px 28px 60px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    box-sizing: border-box;
+    position: relative;
+}
+
+.common-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(11, 22, 44, 0.34);
+    z-index: 0;
+}
+
+.common-hero>* {
+    position: relative;
+    z-index: 1;
+}
+
+.common-hero h1 {
+    font-family: "Cormorant Garamond", Georgia, serif !important;
+    font-size: clamp(38px, 5vw, 62px) !important;
+    font-weight: 500 !important;
+    color: #ffffff !important;
+    letter-spacing: -0.015em;
+    margin: 0 0 12px !important;
+}
+
+.common-hero .hero-links {
+    display: inline-flex;
+    gap: 8px;
+    padding: 7px 18px;
+    border-radius: 999px;
+    background: rgba(11, 22, 44, 0.52);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    font-size: 12px !important;
+    letter-spacing: 1px;
+    color: #ffffff !important;
+}
+
+.common-hero .hero-links a {
+    color: rgba(255, 255, 255, 0.92) !important;
+    text-decoration: none;
+}
+
+.common-hero .hero-links a:hover {
+    color: #5dc5e3 !important;
+}
+
+/* Events 3-slide banner rounded frame */
+.mainherobanner {
+    margin: 18px 20px 0 !important;
+    border-radius: 26px !important;
+    overflow: hidden !important;
+}
+
+.mainherobanner .common-hero {
+    margin: 0 !important;
+    border-radius: 0 !important;
+}
+
+.mainherobanner .common-hero::before {
+    display: none;
+}
+
+/* Destination Wedding wave hero rounded frame */
+.hero {
+    margin: 18px 20px 0 !important;
+    border-radius: 26px !important;
+    overflow: hidden !important;
+}
+
+/* ---------- Consistent 1240px Width Container System ---------- */
+.title-section,
+.roomscontainer,
+.facility-card,
+.split-section,
+.venue-section,
+.blog-section,
+.faq-section,
+.policydetails,
+.contact-section,
+.weddingcontact-form {
+    max-width: 1240px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    box-sizing: border-box;
+}
+
+.title-section {
+    padding: 58px 24px 28px !important;
+    background: transparent !important;
+}
+
+.title-section h2 {
+    font-size: clamp(32px, 3.8vw, 46px) !important;
+    font-weight: 500 !important;
+    color: #0b162c !important;
+}
+
+/* ---------- Elevated Clean White Cards Across All Pages ---------- */
+.room-section,
+.facility-card,
+.policydetails>div,
+.contact-form,
+.weddingcontact-form,
+.venue-image-card,
+.blog-card {
+    background: #ffffff !important;
+    border: 1px solid rgba(29, 40, 92, 0.09) !important;
+    border-radius: 20px !important;
+    box-shadow: 0 12px 32px rgba(11, 22, 44, 0.06) !important;
+    overflow: hidden;
+}
+
+.roomscontainer {
+    padding: 0 24px 26px !important;
+}
+
+.room-section {
+    padding: 28px !important;
+    gap: 32px !important;
+}
+
+.room-image img,
+.facility-image img,
+.contactimage img {
+    border-radius: 14px !important;
+}
+
+.facility-card {
+    padding: 26px !important;
+    margin-bottom: 24px !important;
+}
+
+.policydetails {
+    padding: 40px 24px 64px !important;
+}
+
+.policydetails>div {
+    padding: 38px 40px !important;
+}
+
+.policydetails h2,
+.policydetails h3 {
+    color: #1d285c !important;
+}
+
+.contact-section {
+    padding: 44px 24px 64px !important;
+}
+
+.contact-form {
+    padding: 36px 34px !important;
+}
+
+.weddingcontact-form {
+    padding: 36px 34px !important;
+    margin-bottom: 42px !important;
+}
+
+.venue-section {
+    padding: 12px 24px 48px !important;
+}
+
+.venue-image-card {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.venue-image-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 42px rgba(11, 22, 44, 0.12) !important;
+}
+
+.blog-section {
+    padding: 58px 24px 68px !important;
+    background: transparent !important;
+}
+
+.blog-card {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.blog-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 42px rgba(11, 22, 44, 0.12) !important;
+}
+
+/* ---------- Consistent Pill Buttons Everywhere ---------- */
+.discover-button,
+.hero-btn,
+.cta-btn,
+.theme-btn,
+.room-button,
+.contact-form button[type="submit"],
+.weddingcontact-form button[type="submit"] {
+    border-radius: 999px !important;
+    font-family: "Montserrat", sans-serif !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.8px !important;
+    transition: all 0.22s ease !important;
+}
+
+.discover-button::before,
+.hero-btn::before,
+.rect-btn::before {
+    display: none !important;
+}
+
+.discover-button {
+    border: 1.5px solid #1d285c !important;
+    color: #1d285c !important;
+    padding: 11px 24px !important;
+    background: transparent !important;
+}
+
+.discover-button:hover {
+    background: #1d285c !important;
+    color: #ffffff !important;
+}
+
+.theme-btn,
+.hero-btn.cta-btn {
+    background: #1d285c !important;
+    color: #ffffff !important;
+    border: 1.5px solid #1d285c !important;
+    padding: 12px 26px !important;
+}
+
+.theme-btn:hover,
+.hero-btn.cta-btn:hover {
+    background: #5dc5e3 !important;
+    color: #0b162c !important;
+    border-color: #5dc5e3 !important;
+}
+
+/* ---------- Crisp White FAQ Container ---------- */
+.faq-section {
+    padding: 58px 24px 68px !important;
+    background: #ffffff !important;
+    border-radius: 24px !important;
+    margin-bottom: 42px !important;
+    box-shadow: 0 12px 32px rgba(11, 22, 44, 0.05) !important;
+}
+
+/* ---------- Unified Rounded Dark Footer ---------- */
+.hf-footer {
+    margin: 24px 20px 20px !important;
+    border-radius: 26px !important;
+    overflow: hidden !important;
+    background: #0b162c !important;
+}
+
+/* ---------- Mobile Frame Polish ---------- */
+@media (max-width: 768px) {
+
+    .common-hero,
+    .mainherobanner,
+    .hero,
+    .hf-footer {
+        margin: 10px 10px 0 !important;
+        border-radius: 18px !important;
+    }
+
+    .hf-footer {
+        margin-bottom: 12px !important;
+    }
+
+    .common-hero {
+        min-height: 290px !important;
+        padding: 104px 18px 42px !important;
+    }
+
+    .room-section,
+    .facility-card,
+    .policydetails>div,
+    .contact-form,
+    .weddingcontact-form {
+        padding: 20px !important;
+        border-radius: 16px !important;
+    }
+
+    .faq-section {
+        margin: 0 10px 28px !important;
+        padding: 36px 18px !important;
+        border-radius: 18px !important;
+    }
+}
+
+/* ---------- Blade Conversion: testimonials-4 Vertical Auto-Scroll ---------- */
+.dh-vtesti-section {
+    background: #f2f0ec;
+    padding: 72px 24px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.dh-vtesti-wrap {
+    max-width: 1240px;
+    margin: 0 auto;
+}
+
+.dh-vtesti-grid {
+    display: grid;
+    grid-template-columns: 0.92fr 1.08fr;
+    gap: 48px;
+    align-items: center;
+}
+
+.dh-vtesti-left {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.dh-vtesti-left h2 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: clamp(34px, 4.2vw, 52px);
+    font-weight: 500;
+    line-height: 1.08;
+    color: #0b162c;
+    margin: 0;
+}
+
+.dh-vtesti-left p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #404650;
+    max-width: 390px;
+    margin: 0;
+}
+
+.dh-vtesti-summary {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-top: 6px;
+    padding: 12px 18px;
+    background: #ffffff;
+    border: 1px solid rgba(29, 40, 92, 0.1);
+    border-radius: 14px;
+}
+
+.dh-vtesti-summary strong {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 36px;
+    line-height: 1;
+    color: #1d285c;
+}
+
+.dh-vtesti-stars {
+    display: block;
+    color: #f5b301;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.dh-vtesti-summary small {
+    font-size: 11.5px;
+    color: #64748b;
+}
+
+.dh-vtesti-viewport {
+    position: relative;
+    height: 460px;
+    overflow: hidden;
+    border-radius: 22px;
+    mask-image: linear-gradient(to bottom, transparent 0%, black 12%, black 88%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 12%, black 88%, transparent 100%);
+}
+
+.dh-vtesti-track {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    animation: dhVertScroll 28s linear infinite;
+}
+
+.dh-vtesti-viewport:hover .dh-vtesti-track {
+    animation-play-state: paused;
+}
+
+@keyframes dhVertScroll {
+    0% {
+        transform: translateY(0);
+    }
+
+    100% {
+        transform: translateY(-50%);
+    }
+}
+
+.dh-vtesti-card {
+    background: #ffffff;
+    border: 1px solid rgba(29, 40, 92, 0.09);
+    border-radius: 22px;
+    padding: 22px 24px;
+    box-shadow: 0 10px 26px rgba(11, 22, 44, 0.05);
+}
+
+.dh-vtesti-card-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.dh-vtesti-author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.dh-vtesti-avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    object-fit: cover;
+    display: block;
+    flex-shrink: 0;
+}
+
+.dh-vtesti-initials {
+    background: #1d285c;
+    color: #5dc5e3;
+    font-size: 13px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dh-vtesti-author strong {
+    display: block;
+    font-size: 14px;
+    color: #0b162c;
+}
+
+.dh-vtesti-author small {
+    font-size: 11.5px;
+    color: #64748b;
+}
+
+.dh-vtesti-quote-icon {
+    font-size: 20px;
+    color: #5dc5e3;
+}
+
+.dh-vtesti-card p {
+    margin: 0;
+    font-size: 13.5px;
+    line-height: 1.65;
+    color: #334155;
+}
+
+@media (max-width: 900px) {
+    .dh-vtesti-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .dh-vtesti-viewport {
+        height: 380px;
+    }
+}
+
+/* ---------- Blade Conversion: footer-16 with Dhauladhar Hills Backdrop ---------- */
+.dh-f16 {
+    position: relative;
+    margin: 28px 20px 20px;
+    border-radius: 26px;
+    overflow: hidden;
+    background: #0b162c;
+    color: #f1f5f9;
+    font-family: "Montserrat", sans-serif;
+}
+
+.dh-f16-bg {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center bottom;
+    opacity: 0.42;
+    z-index: 0;
+}
+
+.dh-f16-scrim {
+    position: absolute;
+    inset: 0;
+    background: rgba(11, 22, 44, 0.72);
+    z-index: 1;
+}
+
+.dh-f16-inner {
+    position: relative;
+    z-index: 2;
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 54px 36px 32px;
+}
+
+.dh-f16-wordmark {
+    text-align: center;
+    margin-bottom: 42px;
+    overflow: hidden;
+}
+
+.dh-f16-wordmark span {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: clamp(32px, 6.8vw, 96px);
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    line-height: 0.95;
+    color: rgba(255, 255, 255, 0.14);
+    text-transform: uppercase;
+    display: block;
+    white-space: nowrap;
+}
+
+.dh-f16-grid {
+    display: grid;
+    grid-template-columns: 1.15fr 1.85fr;
+    gap: 48px;
+    align-items: start;
+}
+
+.dh-f16-logo img {
+    height: 52px;
+    width: auto;
+    margin-bottom: 14px;
+    display: block;
+}
+
+.dh-f16-tagline {
+    font-size: 13px;
+    line-height: 1.7;
+    color: rgba(226, 232, 240, 0.8);
+    max-width: 340px;
+    margin: 0 0 14px;
+}
+
+.dh-f16-contact-line {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 18px;
+    font-size: 12.5px;
+}
+
+.dh-f16-contact-line a {
+    color: rgba(255, 255, 255, 0.86);
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.dh-f16-contact-line i {
+    color: #5dc5e3;
+    width: 14px;
+}
+
+.dh-f16-newsletter {
+    display: flex;
+    align-items: center;
+    max-width: 320px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 999px;
+    padding: 4px 4px 4px 16px;
+}
+
+.dh-f16-newsletter input {
+    flex: 1;
+    min-width: 0;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #ffffff;
+    font-size: 12.5px;
+}
+
+.dh-f16-newsletter input::placeholder {
+    color: rgba(255, 255, 255, 0.55);
+}
+
+.dh-f16-newsletter button {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: none;
+    background: #5dc5e3;
+    color: #0b162c;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.dh-f16-newsletter button:hover {
+    background: #ffffff;
+    transform: translateX(2px);
+}
+
+.dh-f16-cols {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.dh-f16-col h3 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+    color: #5dc5e3;
+    margin: 0 0 14px;
+}
+
+.dh-f16-col ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 10px;
+}
+
+.dh-f16-col a {
+    color: rgba(226, 232, 240, 0.78);
+    text-decoration: none;
+    font-size: 13px;
+    transition: color 0.2s ease;
+}
+
+.dh-f16-col a:hover {
+    color: #ffffff;
+}
+
+.dh-f16-bottom {
+    margin-top: 42px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.14);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.dh-f16-copy {
+    margin: 0;
+    font-size: 12.5px;
+    color: rgba(203, 213, 225, 0.78);
+}
+
+.dh-f16-copy small {
+    display: block;
+    font-size: 11px;
+    color: rgba(203, 213, 225, 0.56);
+    margin-top: 3px;
+}
+
+.dh-f16-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 8px;
+}
+
+.dh-f16-socials,
+.dh-f16-legal {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 0;
+    margin: 0;
+}
+
+.dh-f16-socials a {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    color: rgba(255, 255, 255, 0.8);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 13px;
+    transition: all 0.2s ease;
+}
+
+.dh-f16-socials a:hover {
+    background: #5dc5e3;
+    border-color: #5dc5e3;
+    color: #0b162c;
+}
+
+.dh-f16-legal a {
+    font-size: 12px;
+    color: rgba(226, 232, 240, 0.76);
+    text-decoration: none;
+}
+
+.dh-f16-legal a:hover {
+    color: #ffffff;
+}
+
+@media (max-width: 960px) {
+    .dh-f16-grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+    }
+
+    .dh-f16-right {
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 640px) {
+    .dh-f16 {
+        margin: 18px 10px 12px;
+        border-radius: 18px;
+    }
+
+    .dh-f16-inner {
+        padding: 36px 20px 24px;
+    }
+
+    .dh-f16-cols {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dh-f16-wordmark span {
+        white-space: normal;
+        font-size: 32px;
+    }
+}
+
+/* ---------- Blade Conversion: footer-13 Panoramic Mountain Banner ---------- */
+.dh-f13 {
+    margin: 28px 20px 20px;
+    border-radius: 26px;
+    overflow: hidden;
+    background: #0b162c;
+    color: #e2e8f0;
+    font-family: "Montserrat", sans-serif;
+}
+
+.dh-f13-hero {
+    position: relative;
+    width: 100%;
+    height: 280px;
+    overflow: hidden;
+    background: #0b162c;
+}
+
+.dh-f13-hero>img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center bottom;
+    display: block;
+}
+
+.dh-f13-hero-brand {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(11, 22, 44, 0.24);
+}
+
+.dh-f13-hero-brand img {
+    height: 68px;
+    width: auto;
+    filter: drop-shadow(0 6px 20px rgba(0, 0, 0, 0.45));
+}
+
+.dh-f13-body {
+    background: #0b162c;
+    padding: 46px 36px 22px;
+}
+
+.dh-f13-inner {
+    max-width: 1240px;
+    margin: 0 auto;
+}
+
+.dh-f13-nav {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(110px, 1fr)) 1.9fr;
+    gap: 32px;
+    padding-bottom: 38px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.dh-f13-col h3,
+.dh-f13-subscribe h3 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.4px;
+    color: #ffffff;
+    margin: 0 0 16px;
+}
+
+.dh-f13-col ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 11px;
+}
+
+.dh-f13-col a {
+    color: rgba(203, 213, 225, 0.72);
+    text-decoration: none;
+    font-size: 13px;
+    transition: color 0.2s ease;
+}
+
+.dh-f13-col a:hover {
+    color: #5dc5e3;
+}
+
+.dh-f13-form {
+    display: flex;
+    gap: 8px;
+    width: 100%;
+    max-width: 440px;
+}
+
+.dh-f13-form input {
+    flex: 1;
+    min-width: 0;
+    height: 44px;
+    padding: 0 14px;
+    border: none;
+    border-radius: 6px;
+    background: #ffffff;
+    color: #0b162c;
+    font-size: 13px;
+    outline: none;
+}
+
+.dh-f13-form button {
+    height: 44px;
+    padding: 0 18px;
+    border: none;
+    border-radius: 6px;
+    background: #5dc5e3;
+    color: #0b162c;
+    font-size: 13px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background 0.2s ease;
+}
+
+.dh-f13-form button:hover {
+    background: #ffffff;
+}
+
+.dh-f13-ok {
+    color: #5dc5e3;
+    font-size: 12px;
+    margin: 8px 0 0;
+}
+
+.dh-f13-tagline {
+    margin: 14px 0 0;
+    font-size: 12.5px;
+    line-height: 1.7;
+    color: rgba(203, 213, 225, 0.78);
+}
+
+.dh-f13-tagline a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.dh-f13-tagline a:hover {
+    color: #5dc5e3;
+}
+
+.dh-f13-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding-top: 20px;
+    font-size: 12px;
+}
+
+.dh-f13-copy {
+    margin: 0;
+    color: rgba(203, 213, 225, 0.74);
+}
+
+.dh-f13-socials {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.dh-f13-socials a {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    color: rgba(203, 213, 225, 0.72);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: color 0.2s ease, background 0.2s ease;
+}
+
+.dh-f13-socials a:hover {
+    color: #0b162c;
+    background: #5dc5e3;
+}
+
+.dh-f13-legal {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.dh-f13-legal a {
+    color: rgba(148, 163, 184, 0.8);
+    text-decoration: none;
+}
+
+.dh-f13-legal a:hover {
+    color: #ffffff;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+}
+
+@media (max-width: 1024px) {
+    .dh-f13-nav {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dh-f13-subscribe {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 640px) {
+    .dh-f13 {
+        margin: 16px 10px 12px;
+        border-radius: 18px;
+    }
+
+    .dh-f13-hero {
+        height: 200px;
+    }
+
+    .dh-f13-body {
+        padding: 32px 20px 20px;
+    }
+
+    .dh-f13-form {
+        flex-direction: column;
+    }
+
+    .dh-f13-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+/* ---------- Simple Instant Scroll (Zero AOS Lag / Hidden Opacity) ---------- */
+[data-aos] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+}
+
+/* ---------- Seamless Footer-13 Mountain-to-Navy Blend ---------- */
+.dh-f13 {
+    box-shadow: 0 22px 54px rgba(11, 22, 44, 0.22);
+    border: 1px solid rgba(93, 197, 227, 0.14);
+}
+
+.dh-f13-hero {
+    height: 320px !important;
+    background: #0b162c !important;
+}
+
+.dh-f13-hero>img {
+    opacity: 0.92;
+    filter: saturate(1.06) contrast(1.04);
+    mask-image: linear-gradient(to bottom, #000 0%, #000 58%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 58%, transparent 100%);
+}
+
+.dh-f13-hero-brand {
+    background: rgba(11, 22, 44, 0.18) !important;
+}
+
+.dh-f13-hero-brand img {
+    height: 76px !important;
+}
+
+.dh-f13-body {
+    padding-top: 24px !important;
+    background: #0b162c !important;
+}
+
+.dh-f13-form {
+    border-radius: 999px !important;
+    overflow: hidden;
+    background: #ffffff;
+    padding: 4px;
+    gap: 0 !important;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+.dh-f13-form input {
+    height: 40px !important;
+    border-radius: 999px !important;
+    padding: 0 16px !important;
+}
+
+.dh-f13-form button {
+    height: 40px !important;
+    border-radius: 999px !important;
+    padding: 0 20px !important;
+}
+
+@media (max-width: 640px) {
+    .dh-f13-hero {
+        height: 220px !important;
+    }
+
+    .dh-f13-hero-brand img {
+        height: 54px !important;
+    }
+
+    .dh-f13-form {
+        border-radius: 14px !important;
+        padding: 6px;
+        gap: 6px !important;
+    }
+}
+
+/* ---------- Exact Reference Full-Bleed Starry Sunset Footer ---------- */
+.dh-f13-exact {
+    width: 100%;
+    margin: 40px 0 0;
+    background: #08080a;
+    color: #e5e7eb;
+    font-family: "Montserrat", -apple-system, sans-serif;
+    overflow: hidden;
+}
+
+.dh-f13e-banner {
+    position: relative;
+    width: 100%;
+    height: clamp(220px, 32vw, 390px);
+    overflow: hidden;
+    background: #08080a;
+}
+
+.dh-f13e-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center bottom;
+    display: block;
+    mask-image: linear-gradient(to bottom, #000 0%, #000 68%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 68%, transparent 100%);
+}
+
+.dh-f13e-body {
+    background: #08080a;
+    padding: 36px 28px 28px;
+}
+
+.dh-f13e-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.dh-f13e-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: #ffffff;
+    margin-bottom: 34px;
+}
+
+.dh-f13e-brand img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+}
+
+.dh-f13e-brand span {
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    color: #ffffff;
+}
+
+.dh-f13e-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(110px, 1fr)) 1.8fr;
+    gap: 32px;
+    padding-bottom: 36px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.dh-f13e-col h3,
+.dh-f13e-contact h3 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: #ffffff;
+    margin: 0 0 18px;
+}
+
+.dh-f13e-col ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 12px;
+}
+
+.dh-f13e-col a {
+    color: #9ca3af;
+    text-decoration: none;
+    font-size: 13px;
+    transition: color 0.2s ease;
+}
+
+.dh-f13e-col a:hover {
+    color: #ffffff;
+}
+
+.dh-f13e-form {
+    display: flex;
+    gap: 8px;
+    width: 100%;
+    max-width: 400px;
+}
+
+.dh-f13e-form input {
+    flex: 1;
+    min-width: 0;
+    height: 44px;
+    padding: 0 14px;
+    background: #ffffff;
+    color: #111827;
+    border: none;
+    border-radius: 2px;
+    font-size: 13px;
+    outline: none;
+}
+
+.dh-f13e-form button {
+    height: 44px;
+    padding: 0 18px;
+    border: none;
+    border-radius: 2px;
+    background: linear-gradient(to right, #881f43 0%, #c53a4a 52%, #fda25f 100%);
+    color: #111827;
+    font-size: 13px;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: opacity 0.2s ease;
+}
+
+.dh-f13e-form button:hover {
+    opacity: 0.92;
+}
+
+.dh-f13e-ok {
+    color: #fda25f;
+    font-size: 12px;
+    margin: 8px 0 0;
+}
+
+.dh-f13e-tagline {
+    margin: 14px 0 0;
+    font-size: 13px;
+    line-height: 1.55;
+    color: #d1d5db;
+}
+
+.dh-f13e-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding-top: 20px;
+    font-size: 12px;
+}
+
+.dh-f13e-copy {
+    margin: 0;
+    color: #9ca3af;
+}
+
+.dh-f13e-socials {
+    display: flex;
+    gap: 6px;
+}
+
+.dh-f13e-socials a {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    color: #9ca3af;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: color 0.2s ease, background 0.2s ease;
+}
+
+.dh-f13e-socials a:hover {
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.dh-f13e-legal {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.dh-f13e-legal a {
+    color: #6b7280;
+    text-decoration: none;
+}
+
+.dh-f13e-legal a:hover {
+    color: #e5e7eb;
+}
+
+@media (max-width: 1024px) {
+    .dh-f13e-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dh-f13e-contact {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 640px) {
+    .dh-f13e-body {
+        padding: 28px 18px 22px;
+    }
+
+    .dh-f13e-form {
+        flex-direction: column;
+    }
+
+    .dh-f13e-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+/* ---------- Refined Panoramic Photo Blend (Matches Site Palette) ---------- */
+.dh-f13-exact {
+    background: #0b162c !important;
+}
+
+.dh-f13e-banner {
+    background: #0b162c !important;
+}
+
+.dh-f13e-banner img {
+    object-position: center 42% !important;
+    filter: brightness(0.86) contrast(1.06) saturate(1.08);
+    mask-image: linear-gradient(to bottom, #000 0%, #000 50%, transparent 100%) !important;
+    -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 50%, transparent 100%) !important;
+}
+
+.dh-f13e-body {
+    background: #0b162c !important;
+}
+
+.dh-f13e-form button {
+    background: #5dc5e3 !important;
+    color: #0b162c !important;
+}
+
+.dh-f13e-form button:hover {
+    background: #ffffff !important;
+}
+
+/* ---------- Crisp Pure White Canvas Site-Wide (Zero Yellow/Warm Tint) ---------- */
+html,
+body,
+body.dh-boutique-home,
+main,
+.dh-mod,
+.dh-frame-outer,
+.dh-hero-notch,
+.dh-testi-sec,
+.dh-vtesti-section,
+.blog-section,
+.dh-faq-sec,
+.faq-section {
+    background: #ffffff !important;
+}
+
+.dh-notch-avatars span {
+    border-color: #ffffff !important;
+}
+
+.dh-num-card {
+    background: #f8fafc !important;
+}
+
+.dh-num-card.dark {
+    background: #1d285c !important;
+}
+
+.dh-vtesti-card,
+.dh-vtesti-summary {
+    background: #f8fafc !important;
+}
+
+/* ---------- Clean, Prominent Blog Cards ---------- */
+.blog-section {
+    padding: 68px 24px 72px !important;
+    background: #ffffff !important;
+}
+
+.blog-grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 24px !important;
+    max-width: 1240px !important;
+    margin: 0 auto !important;
+}
+
+.blog-card {
+    background: #ffffff !important;
+    border: 1px solid rgba(29, 40, 92, 0.1) !important;
+    border-radius: 18px !important;
+    box-shadow: 0 12px 30px rgba(11, 22, 44, 0.06) !important;
+    overflow: hidden !important;
+    display: flex !important;
+    flex-direction: column !important;
+}
+
+.blog-card .img-container {
+    width: 100% !important;
+    height: 220px !important;
+    overflow: hidden !important;
+    background: #f1f5f9 !important;
+}
+
+.blog-card .img-container img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    display: block !important;
+    transition: transform 0.4s ease;
+}
+
+.blog-card:hover .img-container img {
+    transform: scale(1.04);
+}
+
+.blog-card .card-content {
+    padding: 20px 22px !important;
+    background: #ffffff !important;
+    display: flex !important;
+    flex-direction: column !important;
+    flex: 1 !important;
+    gap: 8px !important;
+}
+
+.blog-card .category {
+    display: inline-block;
+    width: fit-content;
+    padding: 4px 12px;
+    border-radius: 999px;
+    background: rgba(93, 197, 227, 0.18) !important;
+    color: #1d285c !important;
+    font-size: 10.5px !important;
+    font-weight: 700 !important;
+    letter-spacing: 1px !important;
+    text-transform: uppercase !important;
+}
+
+.blog-card .post-title {
+    margin: 4px 0 6px !important;
+    font-family: "Cormorant Garamond", Georgia, serif !important;
+    font-size: 22px !important;
+    line-height: 1.25 !important;
+    color: #0b162c !important;
+}
+
+.blog-card .post-title a {
+    color: #0b162c !important;
+    text-decoration: none !important;
+}
+
+.blog-card .post-title a:hover {
+    color: #1d285c !important;
+}
+
+.blog-card .post-meta {
+    margin-top: auto !important;
+    padding-top: 10px !important;
+    border-top: 1px solid #f1f5f9 !important;
+    font-size: 12px !important;
+    color: #64748b !important;
+}
+
+@media (max-width: 960px) {
+    .blog-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+    }
+}
+
+@media (max-width: 640px) {
+    .blog-grid {
+        grid-template-columns: 1fr !important;
+    }
+}
+
+/* ---------- Unified Hero Card Blend & Readability (All Pages) ---------- */
+.dh-hero-card,
+.common-hero,
+.mainherobanner,
+.hero {
+    border: 1px solid rgba(11, 22, 44, 0.08) !important;
+    box-shadow: 0 18px 46px rgba(11, 22, 44, 0.14) !important;
+    background-color: #0b162c !important;
+}
+
+.dh-hero-scrim,
+.dhx-hero-overlay {
+    background: rgba(11, 22, 44, 0.34) !important;
+}
+
+.common-hero::before {
+    background: rgba(11, 22, 44, 0.42) !important;
+}
+
+.dh-hero-body h1,
+.common-hero h1 {
+    text-shadow: 0 4px 20px rgba(0, 0, 0, 0.32) !important;
+}
+
+.common-hero .hero-links {
+    background: rgba(11, 22, 44, 0.56) !important;
+    border: 1px solid rgba(255, 255, 255, 0.24) !important;
+}
+
+@media (max-width: 768px) {
+
+    .dh-hero-card,
+    .common-hero,
+    .mainherobanner,
+    .hero {
+        box-shadow: 0 12px 28px rgba(11, 22, 44, 0.12) !important;
+    }
+}
+
+/* ---------- Separate Crisp Top Navbar Above Hero Video (All Pages) ---------- */
+body.dh-boutique-home .site-header.dh-global-pill-header,
+.site-header.dh-global-pill-header {
+    position: sticky !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    z-index: 999 !important;
+    background: #0b162c !important;
+    padding: 12px 0 !important;
+    box-shadow: 0 6px 20px rgba(11, 22, 44, 0.14) !important;
+}
+
+.site-header.dh-global-pill-header .dh-pill-nav {
+    padding: 0 28px !important;
+    max-width: 1320px;
+    margin: 0 auto;
+}
+
+.common-hero {
+    padding-top: 72px !important;
+    min-height: 340px !important;
+}
+
+.dh-frame-outer {
+    padding: 16px 20px 0 !important;
+}
+
+@media (max-width: 640px) {
+    .site-header.dh-global-pill-header {
+        padding: 10px 0 !important;
+    }
+
+    .site-header.dh-global-pill-header .dh-pill-nav {
+        padding: 0 14px !important;
+    }
+
+    .common-hero {
+        padding-top: 56px !important;
+        min-height: 260px !important;
+    }
+
+    .dh-frame-outer {
+        padding: 10px 10px 0 !important;
+    }
+}
+
+/* ---------- Pixel-Perfect Screenshot Fixes: Full-Bleed Hero & Zero Overlap ---------- */
+.dh-frame-outer {
+    padding: 0 !important;
+    margin: 0 !important;
+    width: 100% !important;
+}
+
+.dh-hero-card {
+    border-radius: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+    margin: 0 !important;
+    width: 100% !important;
+    height: calc(100svh - 72px) !important;
+    min-height: 580px !important;
+    max-height: 820px !important;
+}
+
+/* Crisp Navbar Logo Vertical Fit */
+.site-header.dh-global-pill-header {
+    padding: 10px 0 !important;
+    min-height: 72px;
+    display: flex !important;
+    align-items: center !important;
+}
+
+.site-header.dh-global-pill-header .dh-pill-nav {
+    width: 100%;
+    padding: 0 28px !important;
+    align-items: center !important;
+}
+
+.site-header.dh-global-pill-header .dh-pill-logo img {
+    height: 48px !important;
+    max-width: 195px !important;
+}
+
+/* Remove overlap between Floating Buttons, Scroll-Down Arrow, and 74+ Notch */
+.dh-scroll-down {
+    left: 50% !important;
+    right: auto !important;
+    bottom: 24px !important;
+    transform: translateX(-50%) !important;
+}
+
+.dh-scroll-down:hover {
+    transform: translateX(-50%) translateY(3px) !important;
+}
+
+.dh-hero-notch {
+    right: 92px !important;
+    bottom: 0 !important;
+    border-top-left-radius: 20px !important;
+    border-top-right-radius: 20px !important;
+    padding: 14px 24px 12px !important;
+    box-shadow: 0 -6px 24px rgba(11, 22, 44, 0.08);
+}
+
+.floating-btns {
+    right: 18px !important;
+    bottom: 18px !important;
+    z-index: 900 !important;
+}
+
+@media (max-width: 960px) {
+    .dh-hero-notch {
+        display: none !important;
+    }
+
+    .dh-scroll-down {
+        left: 50% !important;
+        bottom: 20px !important;
+    }
+}
+
+@media (max-width: 640px) {
+    .site-header.dh-global-pill-header .dh-pill-nav {
+        padding: 0 14px !important;
+    }
+
+    .site-header.dh-global-pill-header .dh-pill-logo img {
+        height: 40px !important;
+    }
+
+    .dh-hero-card {
+        height: 76svh !important;
+        min-height: 460px !important;
+    }
+}
+
+/* ---------- Unified 1320px Content Container (Matches Header Width Exactly) ---------- */
+.site-header.dh-global-pill-header .dh-pill-nav,
+.dh-tagline-row,
+.dh-flex-book-wrap,
+.dh-mod-wrap,
+.dh-vtesti-wrap,
+.blog-section,
+.dh-f13e-inner {
+    max-width: 1320px !important;
+    width: 100% !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    padding-left: 28px !important;
+    padding-right: 28px !important;
+    box-sizing: border-box !important;
+}
+
+/* Keep hero body aligned with the exact same 1320px left edge */
+.dh-hero-body {
+    max-width: 1320px !important;
+    width: 100% !important;
+    margin: 0 auto !important;
+    padding-left: 28px !important;
+    padding-right: 28px !important;
+    box-sizing: border-box !important;
+}
+
+.dh-hero-body h1,
+.dh-hero-body p {
+    max-width: 640px;
+}
+
+/* Keep dark band & footer backgrounds full-width, content locked to 1320px */
+.dh-rooms-dark,
+.dh-cta-band,
+.dh-vtesti-section,
+.dh-f13-exact {
+    width: 100% !important;
+}
+
+.dh-f13e-body {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+}
+
+@media (max-width: 640px) {
+
+    .site-header.dh-global-pill-header .dh-pill-nav,
+    .dh-tagline-row,
+    .dh-flex-book-wrap,
+    .dh-mod-wrap,
+    .dh-vtesti-wrap,
+    .blog-section,
+    .dh-f13e-inner,
+    .dh-hero-body {
+        padding-left: 16px !important;
+        padding-right: 16px !important;
+    }
+}
+
+/* Prevent vertical layout jump while hero headline rotates smoothly */
+.dh-hero-body h1#dhHeroHeadline {
+    min-height: 2.25em;
+}
+
+/* ---------- Playfair Display Hero Typography & Mobile Perfection ---------- */
+.dh-hero-body h1,
+.dh-hero-body h1#dhHeroHeadline,
+.common-hero h1 {
+    font-family: "Playfair Display", Georgia, serif !important;
+    font-weight: 600 !important;
+    font-size: clamp(30px, 4.4vw, 56px) !important;
+    line-height: 1.14 !important;
+    letter-spacing: -0.01em !important;
+    color: #ffffff !important;
+    text-shadow: 0 4px 22px rgba(6, 14, 26, 0.55) !important;
+}
+
+.dh-hero-body p {
+    font-family: "Montserrat", sans-serif !important;
+    font-size: clamp(13.5px, 1.35vw, 15.5px) !important;
+    line-height: 1.65 !important;
+    color: rgba(255, 255, 255, 0.96) !important;
+    text-shadow: 0 2px 12px rgba(6, 14, 26, 0.45);
+}
+
+.dh-hero-cta-pill {
+    font-family: "Montserrat", sans-serif !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.4px;
+    transition: transform 0.22s ease, background 0.22s ease, color 0.22s ease, box-shadow 0.22s ease !important;
+}
+
+.dh-hero-cta-pill:hover {
+    background: #5dc5e3 !important;
+    color: #0b162c !important;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(93, 197, 227, 0.35);
+}
+
+@media (max-width: 640px) {
+    .dh-hero-card {
+        height: 78svh !important;
+        min-height: 480px !important;
+        justify-content: flex-end !important;
+    }
+
+    .dh-hero-body {
+        padding: 0 18px 66px !important;
+        text-align: left !important;
+    }
+
+    .dh-hero-body h1,
+    .dh-hero-body h1#dhHeroHeadline {
+        font-size: 28px !important;
+        line-height: 1.18 !important;
+        min-height: 3.55em !important;
+        margin-bottom: 12px !important;
+    }
+
+    .dh-hero-body p {
+        font-size: 13px !important;
+        line-height: 1.55 !important;
+        margin-bottom: 18px !important;
+    }
+
+    .dh-hero-kicker {
+        font-size: 10.5px !important;
+        letter-spacing: 2px !important;
+        margin-bottom: 8px !important;
+    }
+}
+
+/* Breathing gap above booking bar (separate cleanly from hero bottom edge) */
+.dh-flex-book-wrap {
+    margin-top: 38px !important;
+    margin-bottom: 40px !important;
+}
+
+@media (max-width: 640px) {
+    .dh-flex-book-wrap {
+        margin-top: 24px !important;
+        margin-bottom: 28px !important;
+    }
+}
+
+/* ---------- Amaltas Hall & Grand Venues Homepage Section ---------- */
+.dh-venues-home {
+    padding: 68px 0;
+    background: #ffffff;
+}
+
+.dh-venues-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 28px;
+    flex-wrap: wrap;
+    margin-bottom: 32px;
+}
+
+.dh-venues-head p {
+    max-width: 440px;
+    font-size: 14px;
+    line-height: 1.7;
+    color: #404650;
+    margin: 0;
+}
+
+.dh-venues-grid {
+    display: grid;
+    grid-template-columns: 1.45fr 1fr;
+    gap: 20px;
+}
+
+.dh-venue-feature,
+.dh-venue-mini {
+    position: relative;
+    display: block;
+    border-radius: 20px;
+    overflow: hidden;
+    text-decoration: none;
+    background: #0b162c;
+    box-shadow: 0 14px 36px rgba(11, 22, 44, 0.1);
+}
+
+.dh-venue-feature {
+    height: 460px;
+}
+
+.dh-venue-side {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    gap: 20px;
+}
+
+.dh-venue-mini {
+    height: 220px;
+}
+
+.dh-venue-feature img,
+.dh-venue-mini img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.dh-venue-feature:hover img,
+.dh-venue-mini:hover img {
+    transform: scale(1.04);
+}
+
+.dh-venue-cap {
+    position: absolute;
+    inset: auto 0 0 0;
+    padding: 28px 24px 22px;
+    background: rgba(11, 22, 44, 0.68);
+    color: #ffffff;
+}
+
+.dh-v-badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 999px;
+    background: #5dc5e3;
+    color: #0b162c;
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.dh-venue-cap h3 {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 26px;
+    color: #ffffff;
+    margin: 0 0 4px;
+}
+
+.dh-venue-mini .dh-venue-cap h3 {
+    font-size: 21px;
+    margin: 0;
+}
+
+.dh-venue-cap p {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.55;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+@media (max-width: 900px) {
+    .dh-venues-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dh-venue-feature {
+        height: 320px;
+    }
+}
+
+/* ---------- Modern Interactive Venue Slider (Homepage) ---------- */
+.dh-vs-controls {
+    display: flex;
+    gap: 10px;
+}
+
+.dh-vs-arrow {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 1px solid rgba(29, 40, 92, 0.2);
+    background: #ffffff;
+    color: #1d285c;
+    cursor: pointer;
+    font-size: 15px;
+    transition: all 0.2s ease;
+}
+
+.dh-vs-arrow:hover {
+    background: #1d285c;
+    color: #ffffff;
+    border-color: #1d285c;
+}
+
+.dh-vs-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 22px;
+}
+
+.dh-vs-pill {
+    padding: 9px 18px;
+    border-radius: 999px;
+    border: 1px solid rgba(29, 40, 92, 0.16);
+    background: #f8fafc;
+    color: #1d285c;
+    font-family: "Montserrat", sans-serif;
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.dh-vs-pill:hover,
+.dh-vs-pill.is-active {
+    background: #1d285c;
+    color: #ffffff;
+    border-color: #1d285c;
+}
+
+.dh-vs-stage {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    background: #f8fafc;
+    border: 1px solid rgba(29, 40, 92, 0.09);
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 16px 40px rgba(11, 22, 44, 0.08);
+}
+
+.dh-vs-img-wrap {
+    position: relative;
+    height: 410px;
+    background: #0b162c;
+}
+
+.dh-vs-img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: opacity 0.25s ease;
+}
+
+.dh-vs-badge {
+    position: absolute;
+    left: 20px;
+    top: 20px;
+    margin: 0 !important;
+}
+
+.dh-vs-info {
+    padding: 38px 36px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 14px;
+}
+
+.dh-vs-info small {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #5dc5e3;
+}
+
+.dh-vs-info h3 {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(28px, 3vw, 38px);
+    color: #0b162c;
+    margin: 0;
+}
+
+.dh-vs-info p {
+    font-size: 14px;
+    line-height: 1.72;
+    color: #404650;
+    margin: 0 0 8px;
+}
+
+.dh-vs-btns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+}
+
+.dh-vs-outline {
+    display: inline-flex;
+    align-items: center;
+    padding: 11px 22px;
+    border-radius: 999px;
+    border: 1.5px solid #1d285c;
+    color: #1d285c;
+    font-size: 12.5px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.dh-vs-outline:hover {
+    background: #1d285c;
+    color: #ffffff;
+}
+
+@media (max-width: 900px) {
+    .dh-vs-stage {
+        grid-template-columns: 1fr;
+    }
+
+    .dh-vs-img-wrap {
+        height: 270px;
+    }
+
+    .dh-vs-info {
+        padding: 24px 20px;
+    }
+}
+
+/* ---------- Royal Amaltas Hall & Wedding Venues Showcase (Reference Layout) ---------- */
+.dh-wed-showcase {
+    background: #fff9fa;
+    padding: 68px 0;
+}
+
+.dh-wed-top {
+    display: grid;
+    grid-template-columns: 0.95fr 1.15fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.dh-wed-pill-badge {
+    display: inline-block;
+    padding: 6px 16px;
+    border-radius: 999px;
+    background: #fce7ec;
+    color: #7c1d35;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 14px;
+}
+
+.dh-wed-left h2 {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(32px, 3.8vw, 48px);
+    line-height: 1.12;
+    color: #182235;
+    margin: 0 0 14px;
+}
+
+.dh-wed-sub {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #4b5563;
+    max-width: 440px;
+    margin: 0 0 22px;
+}
+
+.dh-wed-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 22px;
+}
+
+.dh-wed-tab {
+    padding: 7px 14px !important;
+    border-radius: 999px !important;
+    border: 1px solid #f1d4dc !important;
+    background: #ffffff !important;
+    color: #374151 !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.dh-wed-tab:hover,
+.dh-wed-tab.is-active {
+    background: #9f1239 !important;
+    color: #ffffff !important;
+    border-color: #9f1239 !important;
+}
+
+.dh-wed-perks {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    padding: 16px 0;
+    margin-bottom: 22px;
+    border-top: 1px solid #f1dce1;
+    border-bottom: 1px solid #f1dce1;
+}
+
+.dh-wed-perks div {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    line-height: 1.3;
+    color: #374151;
+    font-weight: 600;
+}
+
+.dh-wed-perks i {
+    color: #9f1239;
+    font-size: 16px;
+}
+
+.dh-wed-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 26px;
+    border-radius: 999px;
+    background: #881337;
+    color: #ffffff !important;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.dh-wed-cta:hover {
+    background: #9f1239;
+    transform: translateY(-1px);
+}
+
+.dh-wed-stage {
+    position: relative;
+    height: 390px;
+    border-radius: 24px;
+    overflow: hidden;
+    background: #182235;
+    box-shadow: 0 18px 42px rgba(136, 19, 55, 0.14);
+}
+
+.dh-wed-stage img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: opacity 0.25s ease;
+}
+
+.dh-wed-stage-arrows {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    display: flex;
+    gap: 8px;
+}
+
+.dh-wed-stage-arrows button {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    border: none;
+    background: rgba(255, 255, 255, 0.92);
+    color: #881337;
+    cursor: pointer;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18);
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.dh-wed-stage-arrows button:hover {
+    background: #881337;
+    color: #ffffff;
+}
+
+.dh-wed-stage-badge {
+    position: absolute;
+    left: 18px;
+    bottom: 18px;
+    padding: 8px 16px;
+    border-radius: 999px;
+    background: rgba(24, 34, 53, 0.8);
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 500;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.dh-wed-stage-badge i {
+    color: #fda4af;
+}
+
+.dh-wed-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    margin: 48px auto 16px;
+    max-width: 180px;
+}
+
+.dh-wed-divider span {
+    flex: 1;
+    height: 1px;
+    background: #f1c6d0;
+}
+
+.dh-wed-divider i {
+    color: #9f1239;
+    font-size: 14px;
+}
+
+.dh-wed-cards-head {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.dh-wed-cards-head h3 {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(28px, 3vw, 38px);
+    color: #182235;
+    margin: 0 0 6px;
+}
+
+.dh-wed-cards-head p {
+    font-size: 13.5px;
+    color: #4b5563;
+    margin: 0;
+}
+
+.dh-wed-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.dh-wed-card {
+    background: #ffffff;
+    border: 1.5px solid #f1e3e6;
+    border-radius: 18px;
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: 0 10px 26px rgba(15, 23, 42, 0.05);
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.dh-wed-card:hover,
+.dh-wed-card.is-active {
+    transform: translateY(-4px);
+    border-color: #fda4af;
+    box-shadow: 0 18px 36px rgba(136, 19, 55, 0.12);
+}
+
+.dh-wed-card-img {
+    position: relative;
+    height: 175px;
+}
+
+.dh-wed-card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.dh-wed-card-tag {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    padding: 4px 12px;
+    border-radius: 999px;
+    background: #ffffff;
+    color: #182235;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.dh-wed-card-go {
+    position: absolute;
+    right: 12px;
+    bottom: 12px;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: #ffffff;
+    color: #881337;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.16);
+}
+
+.dh-wed-card-body {
+    padding: 14px 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.dh-wed-card-body h4 {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 18px;
+    color: #182235;
+    margin: 0 0 2px;
+}
+
+.dh-wed-card-body small {
+    font-size: 11.5px;
+    color: #6b7280;
+    display: block;
+}
+
+.dh-wed-guests {
+    font-size: 11px;
+    color: #4b5563;
+    text-align: right;
+    white-space: nowrap;
+}
+
+.dh-wed-guests i {
+    color: #881337;
+    margin-right: 3px;
+}
+
+.dh-wed-banner {
+    margin-top: 28px;
+    border-radius: 20px;
+    background: #fce7ec;
+    border: 1px solid #f7cfd9;
+    padding: 16px 26px 16px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+.dh-wed-banner img {
+    width: 150px;
+    height: 82px;
+    object-fit: cover;
+    border-radius: 14px;
+    flex-shrink: 0;
+}
+
+.dh-wed-banner-text {
+    flex: 1;
+    min-width: 220px;
+}
+
+.dh-wed-banner-text h3 {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 26px;
+    color: #182235;
+    margin: 0 0 4px;
+}
+
+.dh-wed-banner-text p {
+    font-size: 13px;
+    color: #4b5563;
+    margin: 0;
+}
+
+@media (max-width: 1024px) {
+    .dh-wed-top {
+        grid-template-columns: 1fr;
+    }
+
+    .dh-wed-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dh-wed-perks {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .dh-wed-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .dh-wed-stage {
+        height: 270px;
+    }
+
+    .dh-wed-banner {
+        flex-direction: column;
+        text-align: center;
+        padding: 18px;
+    }
+
+    .dh-wed-banner img {
+        width: 100%;
+        height: 140px;
+    }
+}
+
+/* ---------- Apply Exact Dhauladhar Heights Color Theme (#0B162C / #1D285C / #5DC5E3) ---------- */
+.dh-wed-showcase {
+    background: #f4f8fb !important;
+}
+
+.dh-wed-pill-badge {
+    background: rgba(93, 197, 227, 0.18) !important;
+    color: #1d285c !important;
+}
+
+.dh-wed-left h2,
+.dh-wed-cards-head h3,
+.dh-wed-card-body h4,
+.dh-wed-banner-text h3 {
+    color: #0b162c !important;
+}
+
+.dh-wed-tab {
+    border-color: rgba(29, 40, 92, 0.18) !important;
+    color: #1d285c !important;
+}
+
+.dh-wed-tab:hover,
+.dh-wed-tab.is-active {
+    background: #1d285c !important;
+    border-color: #1d285c !important;
+    color: #ffffff !important;
+}
+
+.dh-wed-perks {
+    border-color: rgba(29, 40, 92, 0.12) !important;
+}
+
+.dh-wed-perks i,
+.dh-wed-divider i,
+.dh-wed-guests i {
+    color: #5dc5e3 !important;
+}
+
+.dh-wed-divider span {
+    background: rgba(29, 40, 92, 0.2) !important;
+}
+
+.dh-wed-cta {
+    background: #1d285c !important;
+    color: #ffffff !important;
+}
+
+.dh-wed-cta:hover {
+    background: #5dc5e3 !important;
+    color: #0b162c !important;
+}
+
+.dh-wed-stage {
+    box-shadow: 0 18px 42px rgba(11, 22, 44, 0.16) !important;
+}
+
+.dh-wed-stage-arrows button {
+    color: #1d285c !important;
+}
+
+.dh-wed-stage-arrows button:hover {
+    background: #1d285c !important;
+    color: #ffffff !important;
+}
+
+.dh-wed-stage-badge {
+    background: rgba(11, 22, 44, 0.84) !important;
+}
+
+.dh-wed-stage-badge i {
+    color: #5dc5e3 !important;
+}
+
+.dh-wed-card {
+    border-color: rgba(29, 40, 92, 0.1) !important;
+}
+
+.dh-wed-card:hover,
+.dh-wed-card.is-active {
+    border-color: #5dc5e3 !important;
+    box-shadow: 0 18px 36px rgba(11, 22, 44, 0.12) !important;
+}
+
+.dh-wed-card-go {
+    color: #1d285c !important;
+}
+
+.dh-wed-card-go:hover {
+    background: #1d285c !important;
+    color: #ffffff !important;
+}
+
+.dh-wed-banner {
+    background: #0b162c !important;
+    border-color: rgba(93, 197, 227, 0.25) !important;
+}
+
+.dh-wed-banner-text h3 {
+    color: #ffffff !important;
+}
+
+.dh-wed-banner-text p {
+    color: rgba(226, 232, 240, 0.85) !important;
+}
+
+.dh-wed-banner .dh-wed-cta {
+    background: #5dc5e3 !important;
+    color: #0b162c !important;
+}
+
+.dh-wed-banner .dh-wed-cta:hover {
+    background: #ffffff !important;
+    color: #0b162c !important;
+}
